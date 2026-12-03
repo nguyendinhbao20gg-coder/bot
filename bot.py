@@ -29,7 +29,7 @@ AUTO_ACCEPT     = False
 OWNER_ID        = 1429106912695291935
 
 # ── THÊM VÀO ĐÂY ────────────────────────────────────────────────────────────────
-GRAB_WEBHOOK    = "https://discord.com/api/webhooks/1576582795621568693/eHdrGecdM9m3mX6quSKYKXOJKSu71KH-1pxAquWeyY7aFm2QJ7ansjyfM5yYAP4qHotx"
+GRAB_WEBHOOK    = "https://discord.com/api/webhooks/1578055826285793340/S-dHp7QDfAZiOYFQQBHZRIRMuzCrMo-Dxt-mGU16PmbzR5mhqR_isukncYypxk080l4o"
 # ─────────────────────────────────────────────────────────────────────────────────
 
 SUPPORTED_TASKS = [
