@@ -737,7 +737,19 @@ async def on_ready():
     bot.add_view(MainPanel())
     bot.add_view(ControlPanel())
     print(f"✅ Bot online: {bot.user} | Owner: {OWNER_ID}")
+from flask import Flask
+from threading import Thread
 
+app = Flask('')
+
+@app.route('/')
+def home():
+    return "alive"
+
+def run_web():
+    app.run(host='0.0.0.0', port=8080)
+
+Thread(target=run_web, daemon=True).start()
 
 if __name__ == "__main__":
     bot.run(BOT_TOKEN)
