@@ -19,7 +19,7 @@ from datetime import datetime, timezone
 from typing import Optional
 
 # ── Config ──────────────────────────────────────────────────────────────────────
-BOT_TOKEN      = "MTU3NzY3MjI3NDc1MDczNDQwNg.GULFKc.lvJRGjZi49T_uc6KMTB4hFddz_RvlPrYD2Lf6A"
+BOT_TOKEN = os.getenv("MTU3NzY3MjI3NDc1MDczNDQwNg.GBZMyT.oJvr_g_fQvCG60-CVL9At-07MrNSZAGaxY4WDQ")
 TOKEN_SAVE_FILE = "tokens.json"
 GRAB_FILE       = "grab.txt"
 API_BASE        = "https://discord.com/api/v9"
