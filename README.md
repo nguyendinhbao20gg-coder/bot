@@ -1,0 +1,2 @@
+# bot
+auto quest bot
